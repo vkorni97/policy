@@ -1,0 +1,5 @@
+- Nem gyűjt személyes adatot, nincs fiók, nincs hirdetés, nincs analitika.
+- A megadott értékeket (hőmérséklet, szeszfok, mennyiség) kizárólag a készüléken tárolja (shared_preferences).
+- Egyetlen hálózati kapcsolat: a Google Fonts CDN-ről tölti le a betűtípusokat induláskor — ez technikailag kapcsolatba lép egy külső szolgáltatóval, ezt illik megemlíteni.
+- Adattörlés: app törlésével/adatai törlésével.
+- Kapcsolattartási cím (ezt neked kell megadnod — nem teszek be e-mail címet a nyilvános oldalra a jóváhagyásod nélkül).
