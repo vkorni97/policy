@@ -1,4 +1,4 @@
-# Pálinka Kalkulátor — Adatvédelmi tájékoztató
+# Szeszfok Kalkulátor — Adatvédelmi tájékoztató
 
 Utolsó frissítés: 2026. 09. 08.
 Csomagnév: `hu.palinka.palinka_kalkulator`
@@ -16,7 +16,7 @@ Csomagnév: `hu.palinka.palinka_kalkulator`
 
 ## Mit tárol az alkalmazás
 
-A Pálinka Kalkulátor a legutóbb megadott négy értéket — hőmérséklet,
+A Szeszfok Kalkulátor a legutóbb megadott négy értéket — hőmérséklet,
 mért szeszfok, kívánt szeszfok, mért mennyiség — a készüléked helyi
 tárolójában (`shared_preferences`) menti el, hogy legközelebb ne
 kelljen újra beírnod őket.
@@ -50,7 +50,7 @@ oldalon tájékozódhatsz.
 ## Adattörlés
 
 A helyben tárolt négy érték az alkalmazás adatainak törlésével
-(Beállítások → Alkalmazások → Pálinka Kalkulátor → Tárhely → Adatok
+(Beállítások → Alkalmazások → Szeszfok Kalkulátor → Tárhely → Adatok
 törlése) vagy az alkalmazás eltávolításával azonnal és teljesen
 törlődik.
 
@@ -72,7 +72,7 @@ Kérdés esetén: `ide-kerül-a-kapcsolattartási-email@pelda.hu`
 
 ## English summary
 
-Pálinka Kalkulátor (package `hu.palinka.palinka_kalkulator`) is an
+Szeszfok Kalkulátor (package `hu.palinka.palinka_kalkulator`) is an
 offline alcohol-strength correction and dilution calculator. It
 collects **no personal data**, requires no account, and contains no
 ads, analytics, or crash-reporting SDKs. The four input values you
